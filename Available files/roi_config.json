@@ -1,0 +1,42 @@
+{
+    "right_top": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "top"
+    },
+    "left_top": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "top"
+    },
+    "right_bottom": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "top"
+    },
+    "left_bottom": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "top"
+    },
+    "right_back": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "front"
+    },
+    "left_back": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "front"
+    },
+    "right_front": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "front"
+    },
+    "left_front": {
+        "coords": [0, 0],
+        "height": 2048,
+        "cam_rocation" : "front"
+    }
+}

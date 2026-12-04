@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "source_classes": "class_list.json",
+  "review_required": true,
+  "classes": [
+    {
+      "source_id": 0,
+      "source_label": "damage",
+      "proposal_label": "검토_damage",
+      "qs1_class": null,
+      "qs1_class_id": null,
+      "review": "분류 보류 · 수동 판정"
+    },
+    {
+      "source_id": 1,
+      "source_label": "dust",
+      "proposal_label": "검토_이물",
+      "qs1_class": "이물",
+      "qs1_class_id": "appearance-3",
+      "review": "클래스 확인 및 수동 적용"
+    },
+    {
+      "source_id": 2,
+      "source_label": "solder",
+      "proposal_label": "검토_납볼",
+      "qs1_class": "납볼",
+      "qs1_class_id": "appearance-1",
+      "review": "클래스 확인 및 수동 적용"
+    },
+    {
+      "source_id": 3,
+      "source_label": "scratch",
+      "proposal_label": "검토_스크래치",
+      "qs1_class": "스크래치",
+      "qs1_class_id": "appearance-2",
+      "review": "클래스 확인 및 수동 적용"
+    },
+    {
+      "source_id": 4,
+      "source_label": "label",
+      "proposal_label": "검토_label",
+      "qs1_class": null,
+      "qs1_class_id": null,
+      "review": "분류 보류 · 수동 판정"
+    },
+    {
+      "source_id": 5,
+      "source_label": "dent",
+      "proposal_label": "검토_찍힘",
+      "qs1_class": "찍힘",
+      "qs1_class_id": "appearance-5",
+      "review": "클래스 확인 및 수동 적용"
+    },
+    {
+      "source_id": 6,
+      "source_label": "pass",
+      "proposal_label": "검토_pass",
+      "qs1_class": null,
+      "qs1_class_id": null,
+      "review": "분류 보류 · 수동 판정"
+    }
+  ],
+  "onnx_sha256": "9962c1203f568921fd477be9b451672c89b2b33acd0c4384d7231fd126e2f522",
+  "input_sha256": {
+    "20250326small_ep200.pt": "d96819e05cd2038add3cced60c0880defbcce2933a5fddf2161f9c19964ddf5f",
+    "class_list.json": "21d487effbb84a9d5133ec023da4bb0c031cf2dd8b0eb0e04dc8d513121adc4c",
+    "config.json": "751d885331e3c710e5dbeaecbf9c93c338b00c700512817b74c9d3e4de56c94e",
+    "roi_config.json": "46801412ae35de1269bdacfdd85dffa072f160b4edd51369c66b3a38e247cac2"
+  }
+}

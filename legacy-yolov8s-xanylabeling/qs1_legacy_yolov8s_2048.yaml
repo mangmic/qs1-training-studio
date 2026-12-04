@@ -1,0 +1,15 @@
+type: yolov8
+name: qs1_legacy_yolov8s_2048
+provider: Ultralytics
+display_name: QS1 레거시 YOLOv8s 2048 · 검토용
+model_path: qs1_legacy_yolov8s_2048.onnx
+iou_threshold: 0.45
+conf_threshold: 0.16
+classes:
+- 검토_damage
+- 검토_이물
+- 검토_납볼
+- 검토_스크래치
+- 검토_label
+- 검토_찍힘
+- 검토_pass

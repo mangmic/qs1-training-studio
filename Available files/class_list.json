@@ -1,0 +1,11 @@
+{
+    "class_list": {
+        "0": "damage",
+        "1": "dust",
+        "2": "solder",
+        "3": "scratch",
+        "4": "label",
+        "5": "dent",
+        "6": "pass"
+    }
+}
